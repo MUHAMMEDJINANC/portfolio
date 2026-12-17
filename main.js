@@ -17,13 +17,20 @@ menu.addEventListener('click', () => {
 nav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
 
-const copy = document.querySelector('.copy');
-const status = document.querySelector('.copy-status');
+// Keep the public portfolio URL clean when opened through ChatGPT referral links.
+try {
+  const url = new URL(window.location.href);
+  if (url.searchParams.get('utm_source')?.toLowerCase() === 'chatgpt.com') {
+    url.searchParams.delete('utm_source');
+    window.history.replaceState(window.history.state, '', url.pathname + url.search + url.hash);
+  }
+} catch (_) { /* The portfolio still works if URL changes are restricted. */ }
+
 function legacyCopy(text) {
   const previous = document.activeElement;
   const input = document.createElement('textarea');
   input.value = text;
-  input.setAttribute('aria-label', 'Email address to copy');
+  input.setAttribute('aria-label', 'Text to copy');
   input.setAttribute('readonly', '');
   input.style.cssText = 'position:fixed;left:0;top:0;opacity:0;pointer-events:none;font-size:16px';
   document.body.appendChild(input);
@@ -36,37 +43,33 @@ function legacyCopy(text) {
   finally { input.remove(); previous?.focus(); }
   return ok;
 }
-let copyTimer;
-copy.addEventListener('click', async () => {
-  const email = copy.dataset.email;
-  clearTimeout(copyTimer);
-  let copied = false;
-  // GitHub Pages uses HTTPS; fall back for restrictive browsers or local previews.
+async function copyText(text) {
   if (window.isSecureContext && navigator.clipboard && navigator.clipboard.writeText) {
-    try {
-      await navigator.clipboard.writeText(email);
-      copied = true;
-    } catch (_) { copied = legacyCopy(email); }
-  } else {
-    copied = legacyCopy(email);
+    try { await navigator.clipboard.writeText(text); return true; }
+    catch (_) { return legacyCopy(text); }
   }
-  if (copied) {
-    copy.textContent = 'Email copied ✓';
-    status.textContent = 'Email address copied.';
-    copyTimer = setTimeout(() => {
-      copy.textContent = 'Copy email address';
-      status.textContent = '';
-    }, 2500);
-  } else {
-    status.textContent = 'Copy unavailable. Select and copy the email address above.';
-    const link = document.querySelector('.contact-details a[href^="mailto:"]');
-    const selection = window.getSelection();
-    if (link && selection) {
-      const range = document.createRange();
-      range.selectNodeContents(link);
-      selection.removeAllRanges();
-      selection.addRange(range);
+  return legacyCopy(text);
+}
+function attachCopy(button, status, value, original, success, feedback) {
+  if (!button || !status) return;
+  let timer;
+  button.addEventListener('click', async () => {
+    clearTimeout(timer);
+    const copied = await copyText(value);
+    if (copied) {
+      button.textContent = success;
+      status.textContent = feedback;
+      timer = setTimeout(() => {
+        button.textContent = original;
+        status.textContent = '';
+      }, 2500);
+    } else {
+      status.textContent = 'Copy unavailable. Select and copy: ' + value;
     }
-  }
-});
+  });
+}
+const emailCopy = document.querySelector('[data-email]');
+attachCopy(emailCopy, document.querySelector('.copy-status'), emailCopy?.dataset.email, 'Copy email address', 'Email copied ✓', 'Email address copied.');
+const linkCopy = document.querySelector('.copy-portfolio');
+attachCopy(linkCopy, document.querySelector('.link-copy-status'), linkCopy?.dataset.copy, 'Copy portfolio link', 'Link copied ✓', 'Clean portfolio link copied.');
 document.querySelector('#year').textContent = new Date().getFullYear();

@@ -4,14 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Muhammed Jinan C — Software & Data Engineer</title>
-<meta name="description" content="Muhammed Jinan C builds reliable backends, high-throughput data pipelines, and API integrations. Explore selected projects, professional experience, and engineering work.">
+<meta name="description" content="Muhammed Jinan C — software and data engineer. Payment gateway MIS, financial reconciliation, ETL, Java, Spring Boot, GCP, Playwright, Testsigma and .NET MAUI.">
 <meta name="theme-color" content="#102624">
 <meta property="og:title" content="Muhammed Jinan C — Software & Data Engineer">
 <meta property="og:description" content="Backend systems, data engineering, and practical software. Explore my work and connect.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://muhammedjinanc.github.io/portfolio/">
+<link rel="canonical" href="https://muhammedjinanc.github.io/portfolio/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="styles.css?v=20261217">
-<script defer src="main.js?v=20261217"></script>
+<link rel="stylesheet" href="styles.css?v=20261217-2">
+<script defer src="main.js?v=20261217-2"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -31,7 +33,7 @@
       <div class="hero-copy">
         <div class="location"><span class="status-dot"></span>Bengaluru, India · Open to engineering opportunities</div>
         <h1 id="hero-title">I build software<br class="desktop-break"> that makes <span>data<br class="desktop-break"> work.</span></h1>
-        <p class="intro">I'm <strong>Muhammed Jinan C</strong>, a software developer and junior data engineer with 2 years of experience building reliable backend systems, data pipelines and integrations.</p>
+        <p class="intro">I'm <strong>Muhammed Jinan C</strong>, a software developer and junior data engineer with 2 years of experience building reliable data pipelines, financial reconciliation workflows, backend systems, and integrations.</p>
         <div class="actions">
           <a class="btn primary" href="#work">Explore my work</a>
           <a class="btn secondary" href="assets/Muhammed-Jinan-C-Resume.pdf" download>Download CV <span class="download-icon" aria-hidden="true">↓</span></a>
@@ -49,7 +51,7 @@
           <img src="assets/jinan-professional.webp" alt="Muhammed Jinan C" width="800" height="1000" fetchpriority="high">
           <div class="photo-caption"><span>MUHAMMED JINAN C</span><span>SOFTWARE &amp; DATA ENGINEER</span></div>
         </div>
-        <div class="focus-note"><span>Current focus</span><strong>Backend systems &amp; data infrastructure</strong></div>
+        <div class="focus-note"><span>Current focus</span><strong>Data engineering · payment reconciliation · software quality</strong></div>
       </div>
     </div>
   </section>
@@ -63,34 +65,69 @@
   </section>
   <section class="work section" id="work">
     <div class="wrap">
-      <div class="section-head"><div><p class="eyebrow">Selected work</p><h2>Work that proves<br>what I can do.</h2></div><p>From production data systems to personal full-stack and assistive technology projects, I focus on practical problems and dependable solutions.</p></div>
-      <article class="featured case">
+      <div class="section-head"><div><p class="eyebrow">Selected work</p><h2>Work that proves<br>what I can do.</h2></div><p>From financial data processing and reconciliation to QA automation, connected mobile applications and full-stack projects, I build solutions around real operational needs.</p></div>
+      <article class="featured case pg-case">
         <div class="case-body">
-          <div class="case-meta"><span class="type">Professional experience</span><span>Data engineering</span></div>
-          <h3>Building reliable data at scale</h3>
-          <p class="case-description">At BlueCopa, I developed pipelines and backend integrations for enterprise data processing, with a focus on performance, validation and reliable workflows.</p>
+          <div class="case-meta"><span class="type">Professional project · BlueCopa</span><span>Fintech data engineering</span></div>
+          <h3>Payment Gateway MIS &amp; Financial Reconciliation</h3>
+          <p class="case-description">Contributed to an enterprise payment-reconciliation project spanning <strong>35 payment gateways and financial partners</strong>. The objective was to convert raw payment and settlement files into standardized, validated financial data, reconcile transactions against bank statements, and deliver dependable exports and operational reporting.</p>
           <dl class="case-detail">
-            <div><dt>My contribution</dt><dd>Built and maintained pipelines, created reusable API connectors, and optimized Java transformation logic.</dd></div>
-            <div><dt>Engineering approach</dt><dd>Data ingestion, duplicate detection, validation, joins, aggregations and error handling using Java, Python, SQL and GCS.</dd></div>
-            <div><dt>Outcome</dt><dd>Approximately 70% processing performance improvement through code optimization and workflow tuning.</dd></div>
+            <div><dt>Multi-source ingestion &amp; ETL</dt><dd>Created automated ingestion workflows to receive raw payment files through SFTP connections, email attachments and manual uploads. Standardized incoming formats, applied data-quality checks, and handled file-level and record-level validation issues.</dd></div>
+            <div><dt>Financial transformations</dt><dd>Extracted payment gateway merchant IDs (PG MIDs) and Unique Transaction References (UTRs), mapped and validated transaction fields, calculated gross amounts, commissions and fees, and processed IGST, CGST and SGST. Used joins, lookups, aggregations and deduplication rules to produce accurate settlement-level outputs.</dd></div>
+            <div><dt>Settlement reconciliation &amp; delivery</dt><dd>Aggregated settled amounts, built export workflows to deliver processed data to the client's Google Cloud Storage (GCS), and supported reconciliation summaries against bank statement data. Identified missing, duplicate, unexported and discrepant UTRs for investigation.</dd></div>
           </dl>
-          <p class="insight"><strong>What I took forward:</strong> Data quality and resilience matter as much as speed.</p>
+          <div class="tags"><span>ETL / ELT</span><span>Java</span><span>Python</span><span>SQL</span><span>BigQuery</span><span>GCS</span><span>SFTP</span><span>Financial Reconciliation</span><span>Data Validation</span><span>Workflow Automation</span></div>
         </div>
-        <div class="case-visual pipeline">
-          <div class="visual-top"><span>DATA PROCESSING</span><span>Conceptual architecture</span></div>
-          <div class="pipeline-diagram" aria-label="Conceptual data flow: REST APIs and cloud storage feed data ingestion, transformation and validation, then reliable output">
-             <div class="source-row"><div>REST APIs<span>External systems</span></div><div>GCS<span>Cloud storage</span></div></div>
-             <div class="connector-lines"><i></i><i></i></div>
-             <div class="node">Ingestion <span>Extract and prepare</span></div>
-             <div class="vertical-line"></div>
-             <div class="node highlight-node">Transform &amp; validate <span>Joins · rules · deduplication</span></div>
-             <div class="vertical-line"></div>
-             <div class="node">Reliable output <span>Processed data</span></div>
+        <div class="case-visual pipeline pg-pipeline">
+          <div class="visual-top"><span>PAYMENT DATA FLOW</span><span>Conceptual architecture</span></div>
+          <div class="pg-scope"><strong>35</strong><span>Payment gateways<br>and financial partners</span></div>
+          <div class="pipeline-diagram" aria-label="Payment data workflow: SFTP files, email attachments and manual uploads are ingested, validated, transformed, reconciled and exported to cloud storage with operational reporting">
+            <div class="source-row pg-sources"><div>SFTP<span>Files</span></div><div>Email<span>Attachments</span></div><div>Manual<span>Uploads</span></div></div>
+            <div class="pg-flow-connector"></div>
+            <div class="node">Ingestion workflows <span>Normalize · validate · track</span></div>
+            <div class="vertical-line"></div>
+            <div class="node highlight-node">Financial transformation <span>PG MID · UTR · gross · fees · taxes</span></div>
+            <div class="vertical-line"></div>
+            <div class="node">Settlement aggregation <span>Deduplication · bank statement reconciliation</span></div>
+            <div class="vertical-line"></div>
+            <div class="source-row pg-outputs"><div>Client GCS<span>Settlement exports</span></div><div>Dashboards<span>Summaries &amp; exceptions</span></div></div>
           </div>
-          <div class="visual-metric"><strong>~70%</strong><span>processing<br>performance improvement</span></div>
-          <p class="diagram-note">Illustrative flow based on résumé responsibilities; no proprietary system details.</p>
+          <p class="diagram-note">Conceptual representation of the workflow; no proprietary client data or internal system details are shown.</p>
         </div>
+        <div class="pg-details">
+          <div class="pg-partners">
+            <h4>Gateway &amp; partner coverage</h4>
+            <p>Examples from the wider project:</p>
+            <div class="gateway-list"><span>PayU</span><span>Paytm</span><span>Juspay</span><span>American Express</span><span>Bajaj Finance</span><span>HDFC Bank</span><span>Axis Bank</span><span>Razorpay</span><span>Pine Labs</span><span>Flexmoney</span><span>PayGlocal</span><span>Other gateways &amp; partners</span></div>
+          </div>
+          <div class="pg-reporting">
+            <h4>Operational dashboards &amp; exception reporting</h4>
+            <ul class="report-list">
+              <li><strong>Ingestion &amp; export summaries</strong><span>File counts received, ingested and exported; file status, download and delete options.</span></li>
+              <li><strong>UTR tracking</strong><span>Updated UTR summaries, unexported UTR summaries and discrepancy records.</span></li>
+              <li><strong>Reconciliation summary</strong><span>Compare settlement data with bank statement records and surface mismatches for follow-up.</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="project-outcome"><strong>Engineering impact</strong><p>Improved processing performance by approximately 70% across engineering work through code optimization and workflow tuning, while prioritizing data quality, traceability and reliable delivery.</p></div>
       </article>
+      <div class="professional-grid">
+        <article class="case professional-card">
+          <div class="case-meta"><span class="type">Professional experience · BlueCopa</span></div>
+          <h3>QA &amp; Test Automation</h3>
+          <p>Developed and executed automated test cases for enterprise web applications using Playwright and Testsigma. Converted manual test scenarios into repeatable automated flows covering data pipelines, dashboards, statements and other platform modules.</p>
+          <dl class="case-detail compact"><div><dt>Testing &amp; quality</dt><dd>Functional testing, end-to-end (E2E) testing, regression testing, test execution, defect reporting, root-cause investigation and verification of fixes.</dd></div><div><dt>Contribution</dt><dd>Helped increase repeatable test coverage and identify application issues through systematic testing, debugging and collaboration with development teams.</dd></div></dl>
+          <div class="tags"><span>Playwright</span><span>Testsigma</span><span>QA Automation</span><span>Functional Testing</span><span>Regression Testing</span><span>Defect Tracking</span></div>
+        </article>
+        <article class="case professional-card">
+          <div class="case-meta"><span class="type">Professional experience · InThings Technologies</span></div>
+          <h3>Connected Mobile Application &amp; IoT Testing</h3>
+          <p>Contributed to a cross-platform mobile application built using .NET MAUI, C# and XAML/XML-based UI layouts for configuring and communicating with IoT hardware and sensors.</p>
+          <dl class="case-detail compact"><div><dt>Connectivity testing</dt><dd>Tested Bluetooth Low Energy (BLE) and Wi-Fi connectivity, device discovery, connection stability and app-to-device communication. Investigated connection failures and hardware/sensor interaction issues.</dd></div><div><dt>Responsibility</dt><dd>My connectivity work focused on testing, debugging, troubleshooting and problem-solving rather than developing the hardware, firmware or connectivity protocols.</dd></div></dl>
+          <div class="tags"><span>.NET MAUI</span><span>C#</span><span>XAML / XML</span><span>IoT</span><span>Bluetooth Low Energy</span><span>Wi-Fi Testing</span><span>Hardware Integration Testing</span></div>
+        </article>
+      </div>
+      <div class="personal-heading"><h3>Personal software projects</h3><p>Explore hands-on development outside my professional assignments.</p></div>
       <div class="projects-grid">
         <article class="project case">
           <div class="project-visual tracker" aria-hidden="true">
@@ -139,31 +176,34 @@
   </section>
   <section class="experience section" id="experience">
     <div class="wrap two-col">
-      <div><p class="eyebrow">Experience</p><h2>Built through<br>hands-on work.</h2><p class="section-lead">My professional foundation spans production data engineering, backend development and cross-platform mobile applications.</p></div>
+      <div><p class="eyebrow">Experience</p><h2>Built through<br>hands-on work.</h2><p class="section-lead">My professional foundation spans production data engineering, financial reconciliation, backend development, test automation and cross-platform mobile applications.</p></div>
       <div class="timeline">
-        <article class="timeline-item"><p class="date">September 2025 – Present</p><h3>Junior Data Engineer</h3><p class="company">Asset10 Software Pvt Ltd (BlueCopa) · Bengaluru</p><ul><li>Developed and maintained 100+ data pipelines and 50+ REST API connectors.</li><li>Engineered high-throughput Java processing logic and improved processing performance by approximately 70%.</li><li>Resolved production escalations involving APIs, databases, backend services and third-party integrations.</li></ul></article>
-        <article class="timeline-item"><p class="date">July 2025 – September 2025</p><h3>Mobile App Developer Intern</h3><p class="company">InThings Technologies Pvt Ltd · Bengaluru</p><ul><li>Built modular cross-platform mobile components in C# and XML.</li><li>Integrated backend services with asynchronous REST API communication.</li><li>Debugged, tested and troubleshot application components to improve stability.</li></ul></article>
+        <article class="timeline-item"><p class="date">September 2025 – Present</p><h3>Junior Data Engineer</h3><p class="company">Asset10 Software Pvt Ltd (BlueCopa) · Bengaluru</p><ul><li>Developed and maintained 100+ data pipelines and 50+ reusable REST API connectors for scalable enterprise data integration.</li><li>Worked on a 35-payment-gateway MIS and reconciliation project, including SFTP, email and manual file ingestion, ETL, financial calculations, UTR validation and settlement aggregation.</li><li>Built export workflows to client GCS and operational reporting for file ingestion, export status, UTR exceptions and bank statement reconciliation.</li><li>Engineered high-throughput Java processing logic and improved processing performance by approximately 70% through optimization and workflow tuning.</li><li>Created and executed QA automation test cases using Playwright and Testsigma; investigated defects and validated fixes across enterprise applications.</li><li>Resolved production escalations involving APIs, databases, backend services, data pipelines and third-party integrations.</li></ul></article>
+        <article class="timeline-item"><p class="date">July 2025 – September 2025</p><h3>Mobile App Developer Intern</h3><p class="company">InThings Technologies Pvt Ltd · Bengaluru</p><ul><li>Contributed to a cross-platform IoT mobile application built with .NET MAUI, C# and XAML/XML layouts for hardware and sensor configuration.</li><li>Tested BLE and Wi-Fi connections, device discovery, hardware communication and connectivity scenarios.</li><li>Investigated connectivity defects, debugged application behavior and troubleshot problems to improve stability and usability.</li><li>Worked with asynchronous REST API communication and app components; connectivity responsibilities were testing and problem-solving.</li></ul></article>
       </div>
     </div>
   </section>
   <section class="capabilities section" id="capabilities">
     <div class="wrap"><div class="section-head"><div><p class="eyebrow">Capabilities</p><h2>How I can help.</h2></div><p>I bring a software engineering mindset to data, with an emphasis on maintainable systems and dependable delivery.</p></div>
-    <div class="cap-grid">
+    <div class="cap-grid expanded-cap-grid">
       <article><span class="cap-icon" aria-hidden="true">{ }</span><h3>Backend development</h3><p>Build modular application services and REST APIs with clean object-oriented design.</p><div class="tags"><span>Java</span><span>Spring Boot</span><span>Spring Data JPA</span><span>MySQL</span><span>Maven</span></div></article>
-      <article><span class="cap-icon data-icon" aria-hidden="true">≋</span><h3>Data engineering</h3><p>Ingest, transform and validate data to create scalable, reliable enterprise workflows.</p><div class="tags"><span>Python</span><span>SQL</span><span>ETL</span><span>BigQuery</span><span>GCP / GCS</span></div></article>
-      <article><span class="cap-icon" aria-hidden="true">⇄</span><h3>Integration &amp; delivery</h3><p>Connect systems, troubleshoot production issues, and build web or mobile experiences.</p><div class="tags"><span>REST APIs</span><span>Git / GitHub</span><span>JavaScript</span><span>C#</span><span>HTML / CSS</span></div></article>
+      <article><span class="cap-icon data-icon" aria-hidden="true">≋</span><h3>Data engineering</h3><p>Ingest, transform and validate data to create scalable, reliable enterprise workflows.</p><div class="tags"><span>Python</span><span>SQL</span><span>ETL / ELT</span><span>BigQuery</span><span>GCP / GCS</span><span>Data Pipelines</span><span>SFTP</span><span>Data Quality</span></div></article>
+      <article><span class="cap-icon" aria-hidden="true">⇄</span><h3>Integration &amp; delivery</h3><p>Connect systems, troubleshoot production issues, and build web or mobile experiences.</p><div class="tags"><span>REST APIs</span><span>Git / GitHub</span><span>JavaScript</span><span>HTML / CSS</span><span>API Connectors</span></div></article>
+      <article><span class="cap-icon" aria-hidden="true">₹</span><h3>Fintech &amp; reconciliation</h3><p>Transform raw gateway files into validated settlement data and operational reconciliation insights.</p><div class="tags"><span>PG MIS</span><span>Payment Gateways</span><span>UTR</span><span>PG MID</span><span>Settlement Aggregation</span><span>Bank Reconciliation</span><span>IGST / CGST / SGST</span></div></article>
+      <article><span class="cap-icon" aria-hidden="true">✓</span><h3>QA &amp; software testing</h3><p>Automate repeatable test scenarios, validate application behavior and investigate defects.</p><div class="tags"><span>Playwright</span><span>Testsigma</span><span>E2E Testing</span><span>Regression Testing</span><span>Test Automation</span><span>Debugging</span></div></article>
+      <article><span class="cap-icon" aria-hidden="true">⌁</span><h3>Mobile &amp; IoT testing</h3><p>Test connected mobile applications and resolve device communication and connectivity issues.</p><div class="tags"><span>.NET MAUI</span><span>C#</span><span>XAML / XML</span><span>BLE</span><span>Wi-Fi</span><span>IoT Sensors</span><span>Connectivity Testing</span></div></article>
     </div></div>
   </section>
   <section class="about section" id="about">
     <div class="wrap two-col">
-      <div><p class="eyebrow">About me</p><h2>Curiosity, backed<br>by engineering.</h2><p class="about-copy">I started with computer science and hands-on projects, then moved into mobile application development and enterprise data engineering. I enjoy understanding how systems fit together, finding bottlenecks, and turning requirements into reliable implementations.</p><p class="about-copy">I'm looking to grow as a software engineer, backend developer or data engineer, contributing to teams building products and platforms that matter.</p></div>
-      <div class="education"><article><p class="date">2020 – 2024</p><h3>B.Tech in Computer Science &amp; Engineering</h3><p>MEA Engineering College, Perinthalmanna, Kerala</p></article><article><p class="date">March 2025</p><h3>Junior Software Developer – Level 3</h3><p>NCVET-recognized certification · IT-ITeS Sector Skill Council</p><p>Vinsys IT Services, Generation India &amp; NSDC</p><div class="training-proof"><div><strong>450</strong><span>training hours</span></div><div><strong>90%</strong><span>assessment score</span></div></div></article></div>
+      <div><p class="eyebrow">About me</p><h2>Curiosity, backed<br>by engineering.</h2><p class="about-copy">I started with computer science and Java full-stack development training, followed by IoT mobile application work, QA automation and enterprise data engineering in the financial domain. I enjoy understanding how systems fit together, finding bottlenecks, and turning requirements into reliable implementations.</p><p class="about-copy">I'm looking to grow as a software engineer, backend developer or data engineer, contributing to teams building products and platforms that matter.</p></div>
+      <div class="education"><article><p class="date">2020 – 2024</p><h3>B.Tech in Computer Science &amp; Engineering</h3><p>MEA Engineering College, Perinthalmanna, Kerala</p></article><article><p class="date">March 2025</p><h3>Java Full-Stack Development Training</h3><p>Junior Software Developer – Level 3 · NCVET-recognized certification · IT-ITeS Sector Skill Council</p><p>Vinsys IT Services, Generation India &amp; NSDC</p><p>Completed hands-on training in object-oriented Java, Spring Boot, REST API development, relational databases, SQL/MySQL, HTML, CSS, JavaScript, data structures and algorithms, and full-stack application development.</p><div class="tags"><span>Core Java</span><span>Spring Boot</span><span>REST API</span><span>SQL / MySQL</span><span>HTML / CSS</span><span>JavaScript</span><span>OOP</span><span>DSA</span></div><div class="training-proof"><div><strong>450</strong><span>training hours</span></div><div><strong>90%</strong><span>assessment score</span></div></div></article></div>
     </div>
   </section>
   <section class="contact section" id="contact">
     <div class="wrap contact-grid">
       <div><p class="eyebrow">Let's connect</p><h2>Have a problem<br>worth solving?</h2><p>I'd love to discuss backend, software and data engineering opportunities, or a project where my skills can make a difference.</p><a class="btn primary" href="mailto:muhammedjinanch@gmail.com?subject=Engineering%20opportunity%20-%20Muhammed%20Jinan%20C">Get in touch</a></div>
-      <div class="contact-details"><a href="mailto:muhammedjinanch@gmail.com">muhammedjinanch@gmail.com</a><a href="https://www.linkedin.com/in/muhammedjinan-c/" target="_blank" rel="noopener noreferrer">LinkedIn profile</a><a href="https://github.com/MUHAMMEDJINANC/" target="_blank" rel="noopener noreferrer">GitHub profile</a><a href="assets/Muhammed-Jinan-C-Resume.pdf" download>Download my CV</a><button type="button" class="copy" data-email="muhammedjinanch@gmail.com">Copy email address</button><span class="copy-status" aria-live="polite"></span></div>
+      <div class="contact-details"><a href="mailto:muhammedjinanch@gmail.com">muhammedjinanch@gmail.com</a><a href="https://www.linkedin.com/in/muhammedjinan-c/" target="_blank" rel="noopener noreferrer">LinkedIn profile</a><a href="https://github.com/MUHAMMEDJINANC/" target="_blank" rel="noopener noreferrer">GitHub profile</a><a href="assets/Muhammed-Jinan-C-Resume.pdf" download>Download my CV</a><button type="button" class="copy" data-email="muhammedjinanch@gmail.com">Copy email address</button><span class="copy-status" aria-live="polite"></span><button type="button" class="copy copy-portfolio" data-copy="https://muhammedjinanc.github.io/portfolio/">Copy portfolio link</button><span class="link-copy-status" aria-live="polite"></span></div>
     </div>
   </section>
 </main>
