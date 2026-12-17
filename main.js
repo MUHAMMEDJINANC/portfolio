@@ -71,5 +71,6 @@ function attachCopy(button, status, value, original, success, feedback) {
 const emailCopy = document.querySelector('[data-email]');
 attachCopy(emailCopy, document.querySelector('.copy-status'), emailCopy?.dataset.email, 'Copy email address', 'Email copied ✓', 'Email address copied.');
 const linkCopy = document.querySelector('.copy-portfolio');
-attachCopy(linkCopy, document.querySelector('.link-copy-status'), linkCopy?.dataset.copy, 'Copy portfolio link', 'Link copied ✓', 'Clean portfolio link copied.');
+attachCopy(linkCopy, document.querySelector('.link-copy-status'), new URL('.', window.location.href).href, 'Copy portfolio link', 'Link copied ✓', 'Clean portfolio link copied.');
 document.querySelector('#year').textContent = new Date().getFullYear();
+

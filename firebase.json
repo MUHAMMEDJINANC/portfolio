@@ -1,0 +1,12 @@
+{
+  "hosting": {
+    "site": "muhammed-jinan-c",
+    "public": ".",
+    "ignore": ["firebase.json", ".firebaserc", "README.md", "**/.*", "**/node_modules/**"],
+    "headers": [
+      { "source": "**/*.webp", "headers": [{ "key": "Cache-Control", "value": "public,max-age=86400" }] },
+      { "source": "**/*.pdf", "headers": [{ "key": "Cache-Control", "value": "public,max-age=3600" }] },
+      { "source": "**/*.html", "headers": [{ "key": "Cache-Control", "value": "no-cache" }] }
+    ]
+  }
+}
