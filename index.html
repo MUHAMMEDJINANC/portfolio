@@ -127,7 +127,7 @@
           <div class="tags"><span>.NET MAUI</span><span>C#</span><span>XAML / XML</span><span>IoT</span><span>Bluetooth Low Energy</span><span>Wi-Fi Testing</span><span>Hardware Integration Testing</span></div>
         </article>
       </div>
-      <div class="personal-heading"><h3>Personal software projects</h3><p>Explore hands-on development outside my professional assignments.</p></div>
+      <div class="personal-heading"><h3>Academic &amp; personal software projects</h3><p>Explore hands-on development and academic engineering outside my professional assignments.</p></div>
       <div class="projects-grid">
         <article class="project case">
           <div class="project-visual tracker" aria-hidden="true">
@@ -157,17 +157,27 @@
             <a class="text-link" href="https://github.com/MUHAMMEDJINANC/todo" target="_blank" rel="noopener noreferrer">Explore repository</a>
           </div>
         </article>
-        <article class="project case visual-project">
+        <article class="project case visual-project" id="visual-independence">
           <div class="project-visual vision">
-            <div class="visual-top"><span>VISUAL INDEPENDENCE</span><span>Conceptual system flow</span></div>
-            <div class="vision-center"><div class="scan-view" aria-hidden="true"><div class="scan-frame"><span class="scan-label">OBJECT / TEXT</span><div class="scan-shape"></div><div class="scan-line"></div></div></div><div class="vision-flow"><span>Image capture</span><i></i><span>Object detection &amp; OCR</span><i></i><span>Audio feedback</span></div></div>
+            <div class="visual-top"><span>VISUAL INDEPENDENCE</span><span>Conceptual architecture</span></div>
+            <div class="vision-center"><div class="scan-view" aria-hidden="true"><div class="scan-frame"><span class="scan-label">DETECTED OBJECT</span><div class="scan-shape"></div><div class="scan-line"></div></div></div><div class="vision-flow" aria-label="High-resolution camera captures an image; Raspberry Pi preprocesses frames; OpenCV runs object detection and confidence filtering; text-to-speech announces the detected labels"><span>Camera input</span><i></i><span>Raspberry Pi · frame preprocessing</span><i></i><span>Object detection · confidence filtering</span><i></i><span>Text-to-speech · audio feedback</span></div></div>
+            <div class="visual-metric"><strong>Edge</strong><span>Image processing and spoken feedback on a compact, resource-constrained platform.</span></div>
+            <p class="diagram-note">Conceptual workflow; academic prototype, not a certified mobility or safety device.</p>
           </div>
           <div class="project-body">
-            <div class="case-meta"><span class="type">Assistive technology</span><span>Computer vision</span></div>
+            <div class="case-meta"><span class="type">Academic team project · May 2024</span><span>Computer vision &amp; assistive technology</span></div>
             <h3>Visual Independence &amp; Voice Feedback</h3>
-            <p>An assistive application designed to help visually impaired people understand their surroundings through real-time visual analysis and spoken feedback.</p>
-            <dl class="case-detail compact"><div><dt>What I built</dt><dd>Image capture and analysis workflows for obstacle and object identification, plus an asynchronous OCR pipeline that converts detected text into audio.</dd></div><div><dt>Takeaway</dt><dd>Learned to design computer vision around a real user need and connect perception to an accessible feedback channel.</dd></div></dl>
-            <div class="tags"><span>Python</span><span>Computer Vision</span><span>OCR</span><span>Text-to-Speech</span></div>
+            <p>A B.Tech capstone developed by a four-member team at MEA Engineering College. The prototype was designed to provide people with visual impairments with timely spoken descriptions of recognized objects, using an affordable, portable edge-computing platform.</p>
+            <dl class="case-detail compact">
+              <div><dt>Embedded vision &amp; edge computing</dt><dd>Integrated a high-resolution camera and Raspberry Pi-based processing with Python and OpenCV to capture and analyze visual input. The documented system design uses Single Shot MultiBox Detector (SSD), balancing detection speed with limited computing resources.</dd></div>
+              <div><dt>Deep learning &amp; object detection</dt><dd>The report includes a YOLOv3 reference implementation using OpenCV DNN and NumPy, COCO object labels, image-to-blob preprocessing, neural-network inference, confidence filtering, non-maximum suppression (NMS), and bounding-box visualization.</dd></div>
+              <div><dt>Accessible voice feedback</dt><dd>Translated detected object labels into spoken descriptions with a text-to-speech module using eSpeak. The proposed architecture delivers audio through a speaker or headphones to support awareness of everyday surroundings.</dd></div>
+              <div><dt>Design considerations</dt><dd>The report also explores OCR, voice commands, ultrasonic proximity sensing, GPS and a mobile interface. These are documented design considerations, rather than independently verified prototype capabilities.</dd></div>
+              <div><dt>Evaluation &amp; continuous improvement</dt><dd>The project report describes a simulated evaluation with 20 participants, approximately 90% object-detection accuracy, and around one second of voice feedback delay. It discusses further work on small-object recognition, complex scenes and response latency.</dd></div>
+            </dl>
+            <div class="training-proof" aria-label="Reported academic evaluation metrics"><div><strong>90%</strong><span>Detection accuracy</span></div><div><strong>~1s</strong><span>Audio delay</span></div><div><strong>20</strong><span>Participants</span></div></div>
+            <p class="insight"><strong>Source:</strong> May 2024 project final report, Appendix D (evaluation) and Appendix G (object detection code). Results are self-reported from the academic test setting, not independently validated real-world performance.</p>
+            <div class="tags"><span>Python</span><span>Raspberry Pi / Edge Computing</span><span>OpenCV DNN</span><span>NumPy</span><span>SSD</span><span>YOLOv3</span><span>COCO</span><span>Computer Vision</span><span>Deep Learning</span><span>Object Detection</span><span>NMS</span><span>eSpeak / TTS</span><span>Assistive Technology</span></div>
           </div>
         </article>
       </div>
